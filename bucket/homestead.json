@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "description": "Single-binary SQLite Backend-as-a-Service built for apps and AI agents",
+  "homepage": "https://myhomestead.dev",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/myhomestead/homestead/releases/download/v0.1.0/homestead-v0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "04b228b2a6154df3d7ddedc0dda5b5ab4b49adc3caf9a3322c2662207eb5acbc",
+      "extract_dir": "homestead-v0.1.0-x86_64-pc-windows-msvc"
+    }
+  },
+  "bin": "homestead.exe",
+  "checkver": {
+    "github": "https://github.com/myhomestead/homestead"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/myhomestead/homestead/releases/download/v$version/homestead-v$version-x86_64-pc-windows-msvc.zip",
+        "extract_dir": "homestead-v$version-x86_64-pc-windows-msvc"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}
